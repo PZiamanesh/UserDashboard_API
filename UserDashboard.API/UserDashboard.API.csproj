@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UserDashboard.Application\UserDashboard.Application.csproj" />
+    <ProjectReference Include="..\UserDashboard.Infrastructure\UserDashboard.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
